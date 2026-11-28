@@ -10,7 +10,7 @@ version = findProperty('version') ?: '0.1.0'
 sourceCompatibility = '17'
 targetCompatibility = '17'
 
-mainClassName = 'org.example.TodoApp' // for 'application' plugin
+mainClassName = 'org.example.TodoApp'
 
 repositories {
     mavenCentral()
@@ -26,8 +26,8 @@ test {
 }
 
 shadowJar {
-    archiveBaseName.set('todo-app')
-    archiveClassifier.set('') // no classifier: produce todo-app-<version>.jar
+    archiveBaseName.set('supertodo')
+    archiveClassifier.set('')
     archiveVersion.set(project.version.toString())
     mergeServiceFiles()
 }
